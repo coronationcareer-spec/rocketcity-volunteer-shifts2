@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket City Food Bank – Volunteer Shifts</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h1>Rocket City Food Bank</h1>
+  <p>Volunteer shifts in Huntsville, Alabama. Call (256) 555-0142 to sign up.</p>
+  <table>
+    <thead><tr><th>Date</th><th>Shift</th><th>Location</th><th>Spots</th></tr></thead>
+    <tbody id="shifts"></tbody>
+  </table>
+  <script>
+    fetch('shifts.json')
+      .then((response) => response.json())
+      .then((shifts) => {
+        const body = document.getElementById('shifts');
+        shifts.forEach((shift) => {
+          const row = document.createElement('tr');
+          [shift.date, shift.label, shift.location, shift.capacity].forEach((value) => {
+            const cell = document.createElement('td');
+            cell.textContent = value;
+            row.appendChild(cell);
+          });
+          body.appendChild(row);
+        });
+      });
+  </script>
+</body>
+</html>
