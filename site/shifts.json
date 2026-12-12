@@ -1,6 +1,6 @@
 [
   { "id": "fri-pm-sort", "date": "2026-12-18", "label": "Friday 4-7 PM, food sorting", "location": "Main warehouse", "capacity": 12 },
-  { "id": "sat-am-pantry", "date": "2026-12-19", "label": "Saturday 8-11 AM, mobile pantry", "location": "John Hunt Park", "capacity": 0 },
+  { "id": "sat-am-pantry", "date": "2026-12-19", "label": "Saturday 8-11 AM, mobile pantry", "location": "John Hunt Park", "capacity": 10 },
   { "id": "sat-pm-boxes", "date": "2026-12-19", "label": "Saturday 1-4 PM, holiday box packing", "location": "Main warehouse", "capacity": 20 },
   { "id": "mon-am-seniors", "date": "2026-12-21", "label": "Monday 9 AM-12 PM, senior meal delivery", "location": "Downtown kitchen", "capacity": 8 }
 ]
